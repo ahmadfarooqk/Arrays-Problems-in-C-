@@ -9,7 +9,7 @@ int main()
     {
         if(arr1[i]!=arr2[i])
         {
-            cout<<"Not identical ";
+            cout<<"Not identical arrays ";
             return 0;
         }
 
